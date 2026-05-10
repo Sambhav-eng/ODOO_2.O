@@ -1,0 +1,212 @@
+We are RESTRUCTURING Traveloop completely.
+
+Ignore the previous monolithic architecture and DO NOT continue building from the giant single-file `traveloop.jsx` structure.
+
+We are now following a scalable modular architecture and design system.
+
+# IMPORTANT
+
+Keep the EXISTING visual language and UI style EXACTLY the same:
+
+* dark futuristic SaaS aesthetic
+* near-black background
+* purple accent
+* rounded cards
+* thin borders
+* compact spacing
+* dashboard-centric layout
+* glassmorphism
+* premium modern interactions
+
+DO NOT redesign the product visually.
+
+We are ONLY improving:
+
+* architecture
+* scalability
+* maintainability
+* performance
+* routing
+* component organization
+
+---
+
+# FINAL STACK
+
+Use:
+
+* React + Vite
+* Tailwind CSS
+* React Router
+* Framer Motion
+* Lucide React
+* shadcn/ui
+* Recharts
+* dnd-kit
+* React Hook Form
+
+DO NOT migrate to Next.js.
+
+---
+
+# REMOVE / REVERT UNNECESSARY PREVIOUS STRUCTURE
+
+Remove:
+
+* giant monolithic `traveloop.jsx`
+* duplicated JSX
+* inline massive styling
+* mixed layout/logic structure
+* oversized page components
+* hardcoded repeated UI blocks
+* unnecessary demo placeholder junk
+* broken external image dependencies
+* unoptimized state structure
+
+Do NOT keep everything inside App.jsx.
+
+---
+
+# NEW REQUIRED ARCHITECTURE
+
+Implement EXACTLY this structure:
+
+```txt
+Client/src/
+│
+├── assets/
+│   ├── images/
+│   ├── icons/
+│   └── logos/
+│
+├── components/
+│   ├── auth/
+│   ├── dashboard/
+│   ├── itinerary/
+│   ├── trips/
+│   ├── charts/
+│   ├── community/
+│   ├── profile/
+│   ├── checklist/
+│   ├── notes/
+│   └── ui/
+│
+├── pages/
+│   ├── auth/
+│   ├── dashboard/
+│   ├── trips/
+│   ├── itinerary/
+│   ├── profile/
+│   ├── community/
+│   └── admin/
+│
+├── layouts/
+├── routes/
+├── hooks/
+├── services/
+├── store/
+├── mock/
+├── styles/
+├── utils/
+├── App.jsx
+└── main.jsx
+```
+
+---
+
+# DESIGN TOKENS
+
+Use these globally:
+
+```css
+Background: #06070A
+Card: #111318
+Border: #22252E
+Primary: #8B5CF6
+Secondary: #6D28D9
+Text: #F8FAFC
+Muted: #94A3B8
+```
+
+---
+
+# UI RULES
+
+Must preserve:
+
+* floating topbar
+* futuristic dark cards
+* outlined buttons
+* subtle borders
+* compact spacing
+* premium animations
+* dashboard feel
+* modern travel SaaS aesthetic
+
+Use:
+
+* Framer Motion transitions
+* smooth hover states
+* reusable cards
+* reusable buttons
+* reusable layouts
+
+---
+
+# BUILD PRIORITY
+
+Fully polish first:
+
+1. Login / Signup
+2. Dashboard
+3. Create Trip
+4. My Trips
+5. Itinerary Builder
+6. Budget Dashboard
+7. Public Shared Itinerary
+
+Medium polish:
+8. Activity Search
+9. City Search
+10. Packing Checklist
+11. Notes / Journal
+12. User Profile
+
+Basic functional:
+13. Admin Analytics
+14. Community
+
+---
+
+# CORE REQUIREMENT
+
+The app should FEEL like a real startup product during demo judging.
+
+Prioritize:
+
+* polished frontend
+* smooth interactions
+* beautiful layouts
+* believable workflows
+* animations
+* drag-drop itinerary
+* charts
+* mock AI suggestions
+* premium UX
+
+NOT backend complexity.
+
+---
+
+# NEXT TASK
+
+Start by:
+
+1. cleaning architecture
+2. splitting pages
+3. creating reusable UI components
+4. implementing routing
+5. moving old logic into modular files
+6. removing unnecessary code from previous phases
+
+DO NOT create another giant single-file implementation.

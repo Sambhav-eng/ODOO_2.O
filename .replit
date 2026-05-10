@@ -1,0 +1,41 @@
+modules = ["nodejs-24"]
+
+[deployment]
+router = "application"
+deploymentTarget = "autoscale"
+
+[deployment.postBuild]
+args = ["pnpm", "store", "prune"]
+env = { "CI" = "true" }
+
+[workflows]
+runButton = "Project"
+
+[agent]
+stack = "PNPM_WORKSPACE"
+expertMode = true
+
+[postMerge]
+path = "scripts/post-merge.sh"
+timeoutMs = 20000
+
+[[ports]]
+localPort = 8080
+externalPort = 8080
+
+[[ports]]
+localPort = 8081
+externalPort = 80
+
+[[ports]]
+localPort = 22872
+externalPort = 3000
+
+[userenv]
+
+[userenv.shared]
+MONGODB_URL = "mongodb://atlas-sql-6a005dbbe274a61e99d50d3c-hps8fq.a.query.mongodb.net/sample_mflix?ssl=true&authSource=admin"
+
+[userenv.development]
+
+[userenv.production]

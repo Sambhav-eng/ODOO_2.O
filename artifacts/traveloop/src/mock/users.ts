@@ -1,0 +1,25 @@
+export const MOCK_USER_PROFILE = {
+  name: "Alex Rivera",
+  handle: "@alexrivera",
+  email: "alex@traveloop.app",
+  bio: "Full-time remote engineer, part-time globe-trotter. 34 countries and counting. Coffee snob and amateur photographer.",
+  avatar: "AR",
+  joinedDate: "January 2023",
+  stats: {
+    trips: 12,
+    countries: 18,
+    cities: 34,
+    daysTraveled: 187,
+    totalSpent: 24500,
+    sharedItineraries: 5,
+  },
+  achievements: [
+    { id: "ach-1", title: "First Flight", description: "Created your first trip", earned: true, icon: "Plane" },
+    { id: "ach-2", title: "Globe Trotter", description: "Visited 10+ countries", earned: true, icon: "Globe" },
+    { id: "ach-3", title: "Planner Pro", description: "Built 5 detailed itineraries", earned: true, icon: "Map" },
+    { id: "ach-4", title: "Budget Master", description: "Stayed under budget on 3 trips", earned: true, icon: "DollarSign" },
+    { id: "ach-5", title: "Community Star", description: "5 shared itineraries liked 50+ times", earned: false, icon: "Star" },
+    { id: "ach-6", title: "Century Club", description: "Log 100+ days of travel", earned: false, icon: "Award" },
+  ],
+  recentCountries: ["Japan", "Italy", "Spain", "Portugal", "Thailand", "Indonesia"],
+};
